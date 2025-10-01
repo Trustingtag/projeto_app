@@ -1,0 +1,17 @@
+<Window x:Class="projeto_app.ComputadorListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Computadores" Height="350" Width="600">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBox x:Name="txtNome" Width="150" Margin="0,0,10,0" />
+            <TextBox x:Name="txtSalaId" Width="80" Margin="0,0,10,0" />
+            <Button Content="Adicionar" Click="BtnAdicionar_Click" Width="100"/>
+        </StackPanel>
+        <DataGrid x:Name="dataGrid" Grid.Row="1" AutoGenerateColumns="True"/>
+    </Grid>
+</Window>
